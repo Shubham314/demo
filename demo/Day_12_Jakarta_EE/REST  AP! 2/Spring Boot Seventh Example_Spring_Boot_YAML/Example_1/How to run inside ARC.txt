@@ -1,0 +1,82 @@
+go to ARC
+
+select "POST"
+type
+http://localhost:8080/api/products
+
+select "headers"
+
+Body
+	Raw input		JSON
+
+
+
+{
+  "category":"stationery",
+  "price":150,
+  "proname":"Long Book",
+  "quantity":84
+}
+
+click on "send the request" button. Make sure you get 
+"200"  The response contains no body.
+
+go and check "MySQL" whether record has been added or not.
+
+
+
+select "GET"
+type
+http://localhost:8080/api/products
+	click on "send the request" button. make sure it displays all the records.
+
+
+select "GET"
+type
+http://localhost:8080/api/productsById/3
+
+click on "send the request" button. make sure it displays the record with id "3".
+
+select "GET"
+
+type
+http://localhost:8080/api/productsByCat/clothes
+
+click on "send the request" button. make sure it displays all the records belong to "clothes" category.
+
+
+select "PUT"
+type
+http://localhost:8080/api/products/2
+
+select "headers"
+
+Body
+	Raw input		JSON
+
+
+{
+  "category":"clothes",
+  "price":970,
+  "proname":"Track Pant",
+  "quantity":35
+}
+
+click on "send the request" button. Make sure you get 
+"200"  The response contains no body.
+
+go and check "MySQL" whether record which has id "2" has been updated or not.
+
+
+select "DELETE"
+type
+
+http://localhost:8080/api/products/2
+
+click on "send the request" button. Make sure you get 
+"200"  The response contains no body.
+
+go and check "MySQL" whether record which has id "2" has been deleted or not.
+
+
+

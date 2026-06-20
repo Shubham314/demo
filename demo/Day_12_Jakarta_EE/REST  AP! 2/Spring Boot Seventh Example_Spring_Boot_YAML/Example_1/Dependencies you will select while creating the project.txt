@@ -1,0 +1,7 @@
+web
+	Spring web
+	Spring Boot Devtools
+mysql
+	MySQL Driver
+JPA
+	Spring Data JPA

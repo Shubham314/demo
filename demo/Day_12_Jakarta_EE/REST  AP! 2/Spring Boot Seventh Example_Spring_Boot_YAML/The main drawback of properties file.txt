@@ -1,0 +1,7 @@
+The main drawback of properties file is you've to rewrite each and every thing again and again even if first few words are same for multiple keys.
+e.g.
+
+spring.datasource.url=
+spring.datasource.username=
+spring.datasource.password=
+spring.datasource.driver-class-name=
