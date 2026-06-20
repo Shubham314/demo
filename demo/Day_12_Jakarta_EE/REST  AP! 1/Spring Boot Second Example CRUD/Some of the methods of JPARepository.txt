@@ -1,5 +1,0 @@
-save()
-findById()
-findAll()
-deleteById()
-existsById()

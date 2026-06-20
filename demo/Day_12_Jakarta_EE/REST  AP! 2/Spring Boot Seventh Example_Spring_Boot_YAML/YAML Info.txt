@@ -1,5 +1,0 @@
-Initially YAML was known as "Yet Another Markup Language". But nowadays YAML is known as "Human Readable Data Serialization Standard" for all the programming languages and is often used to write configuration files. It's compatible with all the programming languages.
-
-YAML uses three dashes (---) to indicate the start of a document and three dots ( ...) to indicate the end of a document. Unlike JSON, YAML uses the indentations just like in Python to show the levels in the data. The key/value pairs are separated with a colon and the lists begin with a hyphen in YAML. And also YAML files are written with the extension YML in some places and both .YAML and .YML mean the same file type.
-
-
